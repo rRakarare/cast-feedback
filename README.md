@@ -17,16 +17,16 @@ Danke, dass du **Cast** testest! Hier sammeln wir alles, was dir beim Spielen au
 
 ## 🎮 Direkt aus dem Spiel
 
-**Esc** drücken, unten bei **Feedback**:
+**Esc → Feedback geben …**
 
 - **Bug melden / Feedback / Idee** öffnet das passende Formular im Browser. Dein System (Grafikkarte, Bildschirm, Ort, FPS …) ist **schon eingetragen**.
-- Das Spiel speichert dabei einen **Screenshot** des Moments, ohne das Menü davor, und öffnet den Ordner. Einfach ins Formular ziehen.
+- **Screenshot speichern und zeigen** speichert ein Bild vom Moment, als du Esc gedrückt hast, ohne das Menü davor, und öffnet den Ordner. Einfach ins Formular ziehen.
 
 ## 🤖 Mit deiner KI
 
 Keine Lust auf Formulare? Lass dich von deiner KI (ChatGPT, Claude, Gemini …) interviewen. Sie fragt nach, schreibt einen sauberen Bericht, und du fügst ihn nur noch ein.
 
-1. Im Spiel **Esc → Prompt für deine KI kopieren**. Der Prompt kennt das Spiel und enthält dein System.
+1. Im Spiel **Esc → Feedback geben … → Prompt kopieren**. Der Prompt kennt das Spiel und enthält dein System.
 2. In deiner KI einfügen und die Fragen beantworten.
 3. Den fertigen Bericht ins Formular **[🤖 Bericht von deiner KI](../../issues/new?template=4-ki.yml)** einfügen und den Screenshot dazulegen.
 

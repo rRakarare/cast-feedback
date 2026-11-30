@@ -50,4 +50,4 @@ body:
     id: system
     attributes:
       label: Dein System
-      description: Füllt das Spiel selbst aus, wenn du über Esc → Feedback kommst.
+      description: Füllt das Spiel selbst aus, wenn du über Esc → Feedback geben … kommst.

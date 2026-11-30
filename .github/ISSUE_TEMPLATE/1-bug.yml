@@ -74,7 +74,7 @@ body:
     id: system
     attributes:
       label: Dein System
-      description: Füllt das Spiel selbst aus, wenn du über Esc → Feedback kommst. Sonst gern von Hand.
+      description: Füllt das Spiel selbst aus, wenn du über Esc → Feedback geben … kommst. Sonst gern von Hand.
       placeholder: Windows 11, RTX 3060, 1440p
   - type: textarea
     id: log

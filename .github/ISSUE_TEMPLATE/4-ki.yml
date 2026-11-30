@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Den Prompt dafür gibt es im Spiel (**Esc → Prompt für deine KI kopieren**) oder auf der [Startseite](https://github.com/rRakarare/cast-feedback#-mit-deiner-ki).
+        Den Prompt dafür gibt es im Spiel (**Esc → Feedback geben … → Prompt kopieren**) oder auf der [Startseite](https://github.com/rRakarare/cast-feedback#-mit-deiner-ki).
         Den **Titel** aus dem Bericht oben ins Titelfeld, den **Rest** hier hinein.
   - type: textarea
     id: bericht
@@ -24,4 +24,4 @@ body:
     id: bilder
     attributes:
       label: Screenshot / Video
-      description: Das Spiel speichert beim Klick auf den Knopf einen Screenshot und öffnet den Ordner. Einfach hier hineinziehen.
+      description: Im Spiel unter Esc → Feedback geben … → Screenshot speichern und zeigen. Einfach hier hineinziehen.
