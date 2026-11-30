@@ -41,3 +41,8 @@ body:
     attributes:
       label: Skizze / Referenz
       description: Ein Bild, ein Link, eine Kritzelei. Alles hilft.
+  - type: textarea
+    id: system
+    attributes:
+      label: Dein System
+      description: Füllt das Spiel selbst aus, wenn du über Esc → Feedback kommst.

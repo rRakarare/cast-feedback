@@ -74,7 +74,7 @@ body:
     id: system
     attributes:
       label: Dein System
-      description: Wenn du es weißt. Hilft vor allem bei Grafik- und Absturz-Problemen.
+      description: Füllt das Spiel selbst aus, wenn du über Esc → Feedback kommst. Sonst gern von Hand.
       placeholder: Windows 11, RTX 3060, 1440p
   - type: textarea
     id: log

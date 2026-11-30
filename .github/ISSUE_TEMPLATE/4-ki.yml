@@ -1,0 +1,27 @@
+name: 🤖 Bericht von deiner KI
+description: Den fertigen Bericht einfügen, den deine KI (ChatGPT, Claude, Gemini …) mit dir geschrieben hat.
+labels: ["ki", "neu"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Den Prompt dafür gibt es im Spiel (**Esc → Prompt für deine KI kopieren**) oder auf der [Startseite](https://github.com/rRakarare/cast-feedback#-mit-deiner-ki).
+        Den **Titel** aus dem Bericht oben ins Titelfeld, den **Rest** hier hinein.
+  - type: textarea
+    id: bericht
+    attributes:
+      label: Bericht
+      description: Alles ab „Art:“ bis zum Ende des Codeblocks.
+      placeholder: |
+        Art: Bug
+        Bereich: Zauber & Spracherkennung
+
+        ## Zusammenfassung
+        …
+    validations:
+      required: true
+  - type: textarea
+    id: bilder
+    attributes:
+      label: Screenshot / Video
+      description: Das Spiel speichert beim Klick auf den Knopf einen Screenshot und öffnet den Ordner. Einfach hier hineinziehen.

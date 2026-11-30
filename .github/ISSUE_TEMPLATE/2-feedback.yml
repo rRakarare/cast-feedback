@@ -46,3 +46,8 @@ body:
     attributes:
       label: Screenshot / Video
       description: Wenn es hilft. Einfach hineinziehen.
+  - type: textarea
+    id: system
+    attributes:
+      label: Dein System
+      description: Füllt das Spiel selbst aus, wenn du über Esc → Feedback kommst.
