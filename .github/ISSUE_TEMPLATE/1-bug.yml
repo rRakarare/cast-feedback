@@ -1,0 +1,85 @@
+name: 🐞 Bug melden
+description: Etwas ist kaputt, hängt, stürzt ab oder sieht falsch aus.
+title: "[Bug] "
+labels: ["bug", "neu"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke! Je genauer, desto schneller ist es behoben. Ein Thema pro Eintrag.
+  - type: textarea
+    id: was
+    attributes:
+      label: Was ist passiert?
+      description: Kurz und konkret. Was hast du gesehen?
+      placeholder: Nach der Verwandlung in den Bären war die Kamera im Boden.
+    validations:
+      required: true
+  - type: textarea
+    id: erwartet
+    attributes:
+      label: Was hättest du erwartet?
+      placeholder: Die Kamera bleibt hinter dem Bären.
+  - type: textarea
+    id: schritte
+    attributes:
+      label: Wie kommt man dahin?
+      description: Was hast du kurz vorher gemacht?
+      placeholder: |
+        1. Bergsee, alleine
+        2. „Bear Me“ gesprochen, während ich im Wasser stand
+        3. …
+  - type: dropdown
+    id: wieder
+    attributes:
+      label: Passiert es wieder?
+      options:
+        - Jedes Mal
+        - Manchmal
+        - Nur einmal gesehen
+        - Nicht probiert
+    validations:
+      required: true
+  - type: dropdown
+    id: bereich
+    attributes:
+      label: Bereich
+      options:
+        - Zauber & Spracherkennung
+        - Zauberbuch
+        - Verwandlung (Wolf, Bär)
+        - Steuerung & Kamera
+        - Tiere
+        - Welt & Grafik
+        - Sound & Voice-Chat
+        - Mehrspieler / Steam
+        - Absturz / Start
+        - Etwas anderes
+    validations:
+      required: true
+  - type: dropdown
+    id: modus
+    attributes:
+      label: Gespielt
+      options:
+        - Alleine
+        - Mehrspieler (ich war Host)
+        - Mehrspieler (ich bin beigetreten)
+  - type: textarea
+    id: bilder
+    attributes:
+      label: Screenshot / Video
+      description: Einfach hier hineinziehen.
+  - type: textarea
+    id: system
+    attributes:
+      label: Dein System
+      description: Wenn du es weißt. Hilft vor allem bei Grafik- und Absturz-Problemen.
+      placeholder: Windows 11, RTX 3060, 1440p
+  - type: textarea
+    id: log
+    attributes:
+      label: Log (bei Abstürzen)
+      description: |
+        Die Datei `godot.log` liegt unter `%APPDATA%\Godot\app_userdata\Cast\logs\`.
+        (Win+R drücken, den Pfad einfügen, Enter.) Datei hier hineinziehen.

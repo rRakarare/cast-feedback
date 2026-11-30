@@ -1,0 +1,43 @@
+name: 💡 Idee
+description: Etwas, das du dir im Spiel wünschst. Ein Zauber, ein Tier, ein Ort, eine Mechanik.
+title: "[Idee] "
+labels: ["idee", "neu"]
+body:
+  - type: dropdown
+    id: art
+    attributes:
+      label: Was für eine Idee?
+      options:
+        - Neuer Zauber
+        - Neue Tiergestalt
+        - Neues Tier / Gegner
+        - Neuer Ort
+        - Mehrspieler / Zusammenspiel
+        - Ausrüstung & Fortschritt
+        - Bedienung & Komfort
+        - Etwas anderes
+    validations:
+      required: true
+  - type: textarea
+    id: idee
+    attributes:
+      label: Die Idee
+      description: Beschreib sie so, wie du sie dir im Spiel vorstellst.
+    validations:
+      required: true
+  - type: textarea
+    id: warum
+    attributes:
+      label: Warum wäre das cool?
+      description: Was würde es am Spielen besser oder spannender machen?
+  - type: input
+    id: spruch
+    attributes:
+      label: Zauberspruch (wenn es ein Zauber ist)
+      description: Wie würdest du ihn aussprechen?
+      placeholder: Glacius
+  - type: textarea
+    id: bilder
+    attributes:
+      label: Skizze / Referenz
+      description: Ein Bild, ein Link, eine Kritzelei. Alles hilft.

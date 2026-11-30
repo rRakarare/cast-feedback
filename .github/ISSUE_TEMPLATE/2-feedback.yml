@@ -1,0 +1,48 @@
+name: 💬 Feedback
+description: Wie sich etwas anfühlt. Zu schwer, zu leicht, unklar, nervig, großartig.
+title: "[Feedback] "
+labels: ["feedback", "neu"]
+body:
+  - type: dropdown
+    id: bereich
+    attributes:
+      label: Worum geht es?
+      options:
+        - Zauber & Spracherkennung
+        - Zauberbuch
+        - Verwandlung (Wolf, Bär)
+        - Steuerung & Kamera
+        - Tiere & Kämpfe
+        - Welt & Grafik
+        - Sound & Voice-Chat
+        - Mehrspieler
+        - Das Spiel als Ganzes
+    validations:
+      required: true
+  - type: textarea
+    id: eindruck
+    attributes:
+      label: Dein Eindruck
+      description: Was hat sich gut angefühlt, was nicht? Ehrlich ist am hilfreichsten.
+    validations:
+      required: true
+  - type: textarea
+    id: moment
+    attributes:
+      label: Ein konkreter Moment
+      description: Gab es eine Situation, an der das besonders deutlich wurde?
+      placeholder: Gegen die zwei Wildschweine am Bergsee hatte ich nach drei Novas kein Mana mehr.
+  - type: dropdown
+    id: spass
+    attributes:
+      label: Wie viel Spaß hat dir dieser Teil gemacht?
+      options:
+        - "😍 Richtig viel"
+        - "🙂 Ganz gut"
+        - "😐 Geht so"
+        - "🙁 Eher nicht"
+  - type: textarea
+    id: bilder
+    attributes:
+      label: Screenshot / Video
+      description: Wenn es hilft. Einfach hineinziehen.
